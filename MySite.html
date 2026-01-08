@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Sitio | Influencer Manager</title>
+  <meta name="description" content="Página web sencilla y rápida hecha con HTML/CSS/JS." />
+  <link rel="icon" href="favicon.png"    --bg:#0f172a;       /* azul oscuro */
+      --text:#e2e8f0;     /* gris claro */
+      --accent:#22c55e;   /* verde */
+      --muted:#94a3b8;    /* gris medio */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:sticky;top:0;background:rgba(15,23,42,.85);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #1f2937}
+    .wrap{max-width:1024px;margin:auto;padding:0 16px}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:56px}
+    .brand{font-weight:700;letter-spacing:.25px}
+    .menu{display:flex;gap:16px}
+    .btn{display:inline-block;background:var(--accent);color:#052e16;padding:10px 14px;border-radius:8px;font-weight:600}
+    .btn:hover{opacity:.9}
+    .hero{padding:72px 16px;text-align:center;background:linear-gradient(180deg, rgba(34,197,94,.08), transparent)}
+    .hero h1{font-size:clamp(28px,6vw,48px);margin:0 0 12px}
+    .hero p{color:var(--muted);max-width:720px;margin:0 auto 24px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:32px 0}
+    .card{border:1px solid #1f2937;border-radius:12px;padding:16px;background:#0b1220}
+    .card h3{margin-top:0}
+    .footer{padding:32px 16px;border-top:1px solid #1f2937;color:var(--muted);text-align:center}
+    /* Móvil */
+    @media (max-width:640px){
+      .menu{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">BA Vito</div>
+      <nav class="menu">
+        #serviciosServicios</a>
+        <a hreflioPortfolio</a>
+        #contactoContacto</a>
+      </nav>
+      <a class="btn" href="https://wa.mea>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Construye tu sitio gratis con HTML/CSS/JS</h1>
+      <p>Plantilla ligera y moderna. Edita el texto, colores y enlaces. Súbelo a GitHub Pages o Neocities y comparte tu trabajo en minutos.</p>
+      #contactoEmpezar ahora</a>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="servicios" class="grid">
+      <article class="card">
+        <h3>Diseño sencillo</h3>
+        <p>Usa esta base limpia, sin frameworks, para cargar rápido y posicionar mejor.</p>
+      </article>
+      <article class="card">
+        <h3>100% editable</h3>
+        <p>Acceso total al código: modifica HTML, CSS y JS como quieras.</p>
+      </article>
+      <article class="card">
+        <h3>Listo para Analytics</h3>
+        <p>Integra la etiqueta de Google (GA4) fácilmente para medir visitas y conversiones.</p>
+      </article>
+    </section>
+
+    <section id="portfolio" class="grid">
+      <article class="card">
+        <h3>Proyecto 1</h3>
+        <p>Describe tu trabajo. Añade una imagen <code>img/proyecto1.jpg</code> y enlaces.</p>
+        <p>#Ver proyecto →</a></p>
+      </article>
+      <article class="card">
+        <h3>Proyecto 2</h3>
+        <p>Otro ejemplo. Puedes duplicar esta tarjeta y personalizarla.</p>
+        <p>#Ver proyecto →</a></p>
+      </article>
+      <article class="card">
+        <h3>Proyecto 3</h3>
+        <p>Tu mejor trabajo aquí. Usa descripciones claras y llamadas a la acción.</p>
+        <p>#Ver proyecto →</a></p>
+      </article>
+    </section>
+
+    <section id="contacto" class="grid">
+      <article class="card">
+        <h3>Contáctame</h3>
+        <p>San Pedro, San José, Costa Rica. Respondo rápido por WhatsApp o correo.</p>
+        <p><a class="btn" href="mailto:contacto@example.com
+      </article>
+      <article class="card">
+        <h3>Redes</h3>
+        <p><a href="#"/a> · <aacebook</a> · #LinkedIn</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="y"></span> BA Vito · Hecho con HTML/CSS/JS</small>
+  </footer>
+
+  <script>
+    // Año automático
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Ejemplo: medir clics en botones (luego puedes enviar a GA4)
+    document.querySelectorAll('.btn').forEach(btn=>{
+      btn.addEventListener('click',()=>console.log('Click en botón:', btn.textContent));
+    });
+  </script>
+</body>
+</html>
+
